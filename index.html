@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PEONY CAFE</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+<!-- Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+
+/* Homeca Section */
+
+.homeca-section {
+    overflow: hidden;
+}
+
+.homeca-image {
+    height: 520px;
+    object-fit: cover;
+}
+
+.homeca-content { 
+	width: 45%;
+    left: 5% !important;
+    transform: translateY(-50%) !important;
+    text-align: left;
+}
+
+.homeca-subtitle {
+    color: #754C50;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+.homeca-content h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #754C50;
+    font-size: 55px;
+    font-weight: 500;
+}
+
+.homeca-description {
+    color: #754C50;
+    font-size: 18px;
+}
+
+.homeca-btn {
+    background-color: #D98FA5;
+    color: white;
+    border: 1px solid #D98FA5;
+    padding: 12px 28px;
+}
+
+.homeca-btn:hover {
+    background-color: #C47D93;
+    color: white;
+}
+
+/* Mobile Screen */
+
+@media (max-width: 768px) {
+
+    .homeca-image {
+        height: 400px;
+    }
+
+    .homeca-content h1 {
+        font-size: 34px;
+    }
+
+    .homeca-description {
+        font-size: 15px;
+    }
+
+}
+
+    /* Navigation Bar Colors */
+
+    .navbar-brand {
+        color: #754C50;
+    }
+
+    .navbar-nav .nav-link {
+        color: #754C50;
+    }
+
+    .navbar-nav .nav-link.active {
+        color: #D98FA5;
+    }
+
+    .navbar-nav .nav-link:hover {
+        color: #D98FA5;
+    }
+
+    .nav-icon {
+        color: #754C50;
+    }
+	
+	/* Menu Section */
+
+.menu-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #754C50;
+    font-size: 40px;
+}
+
+.menu-description {
+    color: #8B686B;
+}
+
+.card-img-top {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #754C50;
+}
+
+.product-price {
+    color: #D98FA5;
+    font-weight: bold;
+}
+
+/* About Us Section */
+
+.about-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #754C50;
+    font-size: 40px;
+}
+
+.about-content p {
+    color: #8B686B;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Contact Section */
+
+.contact-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #754C50;
+    font-size: 40px;
+}
+
+.contact-description {
+    color: #8B686B;
+}
+
+.form-label {
+    color: #754C50;
+}
+
+.form-control {
+    border: 1px solid #E8D5D8;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: #D98FA5;
+    box-shadow: 0 0 0 0.2rem rgba(217, 143, 165, 0.2);
+}
+
+.contact-btn {
+    background-color: #D98FA5;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+}
+
+.contact-btn:hover {
+    background-color: #C47D93;
+    color: white;
+}
+
+/* Footer Section */
+
+.footer-section {
+    background-color: #FFF9F3;
+    padding: 45px 0 20px;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #754C50;
+    font-size: 28px;
+}
+
+.footer-text {
+    color: #8B686B;
+    margin: 15px 0;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: #754C50;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.footer-links a:hover {
+    color: #D98FA5;
+}
+
+.footer-social a {
+    color: #754C50;
+    font-size: 20px;
+    margin: 0 10px;
+}
+
+.footer-social a:hover {
+    color: #D98FA5;
+}
+
+.footer-section hr {
+    border-color: #D98FA5;
+    margin: 25px 0 15px;
+}
+
+.copyright {
+    color: #8B686B;
+    font-size: 13px;
+}
+
+</style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg bg-white">
+
+        <div class="container">
+
+            <!-- Café Logo -->
+			<a class="navbar-brand" href="#home">
+			<img src="images/logo.jpg" alt="PEONY CAFÉ Logo" height="65">
+			</a>
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Navigation Content -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <!-- Navigation Links -->
+                <ul class="navbar-nav mx-auto gap-4">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+					<li class="nav-item">
+						<a class="nav-link" href="#menu">Menu</a>
+					</li>
+
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Explore</a>
+
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#menu">Drinks</a></li>
+        <li><a class="dropdown-item" href="#menu">Sweet</a></li>
+        <li><a class="dropdown-item" href="#hours">Opening Times</a></li>
+    </ul>
+</li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+                <!-- Navigation Icons -->
+                <div class="d-flex align-items-center gap-3">
+
+                    <!-- Search Icon -->
+                    <a href="#search" class="nav-icon" aria-label="Search">
+                        <i class="bi bi-search"></i>
+                    </a>
+
+                    <!-- Shopping Cart Icon -->
+                    <a href="#cart" class="nav-icon" aria-label="Shopping Cart">
+                        <i class="bi bi-bag"></i>
+                    </a>
+
+                    <!-- Account Icon -->
+                    <a href="#account" class="nav-icon" aria-label="My Account">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+	<!-- Homeca Section -->
+	<section id="home" class="homeca-section position-relative">
+    <div class="container-fluid p-0">	
+    <!-- Background Image -->
+    <img src="images/home-cafe.jpg"
+         class="img-fluid w-100 homeca-image"
+         alt="Coffee cup with flowers">
+
+    <!-- Home Text -->
+    <div class="homeca-content position-absolute top-50 start-50 translate-middle text-center">
+
+        <p class="homeca-subtitle">FRESH & DELICIOUS</p>
+
+        <h1> Sweet Moment <br> With Us </h1>
+
+        <p class="homeca-description"> Made with love for you </p>
+
+        <a href="#menu" class="btn homeca-btn"> View Menu </a>
+	</div>
+	</div>
+
+</section>
+
+	<!-- Menu Section -->
+	<section id="menu" class="container my-5">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-5">
+
+        <h2 class="menu-title fw-bold">Our Menu</h2>
+
+        <p class="menu-description">A delightful selection of coffee, drinks and sweet treats.</p>
+
+    </div>
+
+    <!-- Menu Products -->
+    <div class="row g-4">
+
+        <!-- Product 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100">
+
+                <img src="images/coffee.jpg"
+                     class="card-img-top"
+                     alt="Coffee">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">Iced Latte</h5>
+
+                    <p class="card-text"> Smooth espresso blended with fresh milk.</p>
+
+                    <p class="product-price">18 SAR</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100">
+
+                <img src="images/matcha.jpg"
+                     class="card-img-top"
+                     alt="Matcha">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">Iced Matcha</h5>
+
+                    <p class="card-text"> Japanese matcha with vanilla syrup.</p>
+
+                    <p class="product-price">20 SAR</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100">
+
+                <img src="images/cake.jpg"
+                     class="card-img-top"
+                     alt="Cake">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">Strawberry Cake</h5>
+
+                    <p class="card-text"> Soft cake topped with fresh strawberries.</p>
+
+                    <p class="product-price">24 SAR</p>
+
+                </div>
+
+            </div>
+
+        </div>
+		
+		
+        <!-- Product 4 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100">
+
+                <img src="images/drinkf.jpg"
+                     class="card-img-top"
+                     alt="Signature Drink">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">Our Signature Drink</h5>
+
+                    <p class="card-text"> Our signature strawberry & rose milk drink.</p>
+
+                    <p class="product-price">22 SAR</p>
+
+                </div>
+
+            </div>
+
+        </div>
+		
+		
+        <!-- Product 5 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100">
+
+                <img src="images/milkst.jpg"
+                     class="card-img-top"
+                     alt="Strawberry milk">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">Strawberry Milk</h5>
+
+                    <p class="card-text"> Fresh, natural strawberry milk with no additives.</p>
+
+                    <p class="product-price">20 SAR</p>
+
+                </div>
+
+            </div>
+
+        </div>
+		
+		
+        <!-- Product 6 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100">
+
+                <img src="images/cakero.jpg"
+                     class="card-img-top"
+                     alt="RoseCake">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">Rose Cake</h5>
+
+                    <p class="card-text"> Delicate cake with a touch of rose.</p>
+
+                    <p class="product-price">26 SAR</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Product 7 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100">
+
+                <img src="images/cakeso.jpg"
+                     class="card-img-top"
+                     alt="cutecake">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">Kawaii Cake</h5>
+
+                    <p class="card-text"> Cute, light & fluffy Japanese sponge cake.</p>
+
+                    <p class="product-price">26 SAR</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Product 8 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100">
+
+                <img src="images/pudding.jpg"
+                     class="card-img-top"
+                     alt="pudding">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">Crème Caramel</h5>
+
+                    <p class="card-text"> Silky smooth custard topped with golden caramel.</p>
+
+                    <p class="product-price">16 SAR</p>
+
+                </div>
+
+            </div>
+
+        </div>
+		
+        <!-- Product 9 -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100">
+
+                <img src="images/croissant.jpg"
+                     class="card-img-top"
+                     alt="croissant">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">Strawberry Croissant</h5>
+
+                    <p class="card-text"> Flaky croissant dusted with powdered sugar.</p>
+
+                    <p class="product-price">12 SAR</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+</section>
+
+<!-- About Us Section -->
+<section id="about" class="container my-5">
+
+    <div class="row align-items-center g-5">
+
+        <!-- About Image -->
+        <div class="col-12 col-md-6">
+            <img src="images/aboutUs.jpg"
+                 class="img-fluid rounded"
+                 alt="Fresh Strawberry Cake">
+        </div>
+
+        <!-- About Text -->
+        <div class="col-12 col-md-6 about-content">
+
+            <h2 class="about-title">A Little About Us</h2>
+
+            <p>
+                At PEONY CAFÉ, we believe in making every moment sweeter.
+                From freshly brewed drinks to delightful treats,
+                every detail is made with love.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Café Features Section -->
+<section class="container my-5">
+    <div class="text-center mb-4">
+        <h2 class="menu-title">Why You'll Love PEONY CAFÉ</h2>
+    </div>
+
+    <!-- Unordered List -->
+    <ul class="list-unstyled text-center mb-4">
+        <li>Freshly Made Drinks</li>
+        <li>Delicious Sweets</li>
+        <li>Cozy Atmosphere</li>
+        <li>Made With Love</li>
+    </ul>
+	
+	<!-- Ordered List -->
+	<div class="text-center">
+    <ol class="d-inline-block text-start">
+		<li>Choose your favorite drink</li>
+		<li>Pick a delicious sweets</li>
+		<li>Enjoy your PEONY moment</li>
+	</ol>
+	</div>
+    <!-- Bootstrap List Group -->
+    <ul class="list-group text-center">
+        <li class="list-group-item">Coffee & Matcha</li>
+        <li class="list-group-item">Sweet Treats</li>
+        <li class="list-group-item">Special Drinks</li>
+    </ul>
+</section>
+
+<!-- Discover Section -->
+<section class="container my-5 text-center">
+
+    <h2 class="menu-title mb-4">Discover PEONY</h2>
+
+    <div class="d-flex justify-content-center flex-wrap gap-3">
+
+        <a href="#menu" class="btn btn-lg"
+           style="background-color: #D98FA5; color: white;">
+            View Menu
+        </a>
+
+        <a href="#about" class="btn btn-sm"
+			style="background-color: #FCE4EC; color: #754C50; font-size: 13px; padding: 6px 12px;">
+			Our Story
+		</a>
+
+        <a href="#contact" class="btn"
+           style="background-color: #C47D93; color: white;">
+            Contact Us
+        </a>
+
+    </div>
+
+    <div class="mt-4">
+        <button class="btn" type="button" disabled
+                style="background-color: #FCE4EC; color: #754C50;">
+            <span class="spinner-border spinner-border-sm"></span>
+            Preparing Your Order...
+        </button>
+    </div>
+
+</section>
+
+<!-- Button Groups Section -->
+<section class="container my-5 text-center">
+
+    <h2 class="menu-title mb-4">Choose Your Favorite</h2>
+
+    <div class="btn-group" role="group">
+
+        <button type="button" class="btn" style="background-color: #D98FA5; color: white;">Coffee</button>
+		<button type="button" class="btn btn-outline-secondary">Matcha</button>
+        <button type="button" class="btn" style="background-color: #C47D93; color: white;">Sweet</button>
+		<button type="button" class="btn btn-outline-secondary">Drinks</button>
+
+    </div>
+
+</section>
+
+<!-- Opening Times Section -->
+
+<section class="container my-5" id="hours">
+    <div class="text-center mb-4">
+        <h2 class="menu-title" style="color: #754C50;">Opening Times</h2>
+		<p style="color: #8B686B;"> We are waiting to welcome you! </p>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered text-center" style="background-color: #FFF0F4;">
+            <thead>
+                <tr>
+                    <th style="background-color: #D98FA5; color: white;">Days</th>
+					<th style="background-color: #D98FA5; color: white;">Hours</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sunday - Thursday</td>
+                    <td>6:00 AM - 10:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Friday - Saturday</td>
+                    <td>4:00 PM - 2:00 AM</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+	<!-- Contact Section -->
+	<section id="contact" class="container my-5">
+
+    <div class="text-center mb-5">
+        <h2 class="contact-title fw-semibold">Get in Touch</h2>
+        <p class="contact-description"> We'd love to hear from you! </p>
+    </div>
+
+    <div class="row justify-content-center">
+
+        <div class="col-12 col-md-8 col-lg-6">
+
+            <form>
+
+                <!-- Name -->
+                <div class="mb-3">
+                    <label class="form-label">Your Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your name">
+                </div>
+
+                <!-- Email -->
+                <div class="mb-3">
+                    <label class="form-label">Your Email</label>
+                    <input type="email" class="form-control" placeholder="Enter your email">
+                </div>
+
+                <!-- Password -->
+                <div class="mb-3">
+                    <label class="form-label">Password</label>
+                    <input type="password" class="form-control" placeholder="Enter your password">
+                    <div class="form-text"> Your password must be at least 8 characters.</div>
+                </div>
+
+                <!-- Favorite Drink -->
+                <div class="mb-3">
+                    <label class="form-label">Your Favorite Drink</label>
+                    <select class="form-select">
+                        <option selected>Choose your favorite</option>
+                        <option>Coffee</option>
+                        <option>Matcha</option>
+                        <option>Strawberry Milk</option>
+                        <option>Other Drinks</option>
+                    </select>
+                </div>
+
+                <!-- Favorite Treats -->
+                <div class="mb-3">
+                    <label class="form-label">What do you like?</label>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="coffee">
+                        <label class="form-check-label" for="coffee"> Coffee</label>
+                    </div>
+					
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="matcha">
+                        <label class="form-check-label" for="matcha">Matcha</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="sweet">
+                        <label class="form-check-label" for="sweet">Sweets</label>
+                    </div>
+					
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="bakery">
+                        <label class="form-check-label" for="bakery">Bakery</label>
+                    </div>
+					
+                </div>
+
+                <!-- Visit Type -->
+                <div class="mb-3">
+                    <label class="form-label">How often do you visit us?</label>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="visit" id="firstVisit">
+                        <label class="form-check-label" for="firstVisit">First time</label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="visit" id="regularVisit">
+                        <label class="form-check-label" for="regularVisit">Regular visitor</label>
+                    </div>
+					
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="visit" id="notVisitYet">
+                        <label class="form-check-label" for="notVisitYet">I haven't visited yet</label>
+                    </div>
+                </div>
+
+                <!-- Message -->
+                <div class="mb-3">
+                    <label class="form-label">Your Message</label>
+                    <textarea class="form-control" rows="4" placeholder="Write your message"></textarea>
+                </div>
+
+                <!-- Disabled Field -->
+                <div class="mb-3">
+                    <label class="form-label">Order Status</label>
+                    <input type="text" class="form-control" value="Not available yet" disabled>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="text-center">
+                    <button type="submit" class="btn contact-btn">Send</button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+				<!-- Footer -->
+		<footer class="footer-section">
+
+		<div class="container text-center">
+
+        <h3 class="footer-logo">PEONY CAFÉ</h3>
+
+        <p class="footer-text">Made with love, served with sweetness.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="mailto:hello@peonycafe.com" aria-label="Email">
+                <i class="bi bi-envelope"></i>
+            </a>
+        </div>
+
+        <hr>
+
+        <p class="copyright">© 2026 PEONY CAFÉ. All Rights Reserved.</p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
